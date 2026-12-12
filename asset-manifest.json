@@ -1,11 +1,11 @@
 {
   "files": {
-    "main.css": "/PortfolioWebsite/static/css/main.ce3ba01f.chunk.css",
-    "main.js": "/PortfolioWebsite/static/js/main.40d9af60.chunk.js",
+    "main.css": "/PortfolioWebsite/static/css/main.96b15da6.chunk.css",
+    "main.js": "/PortfolioWebsite/static/js/main.831b6f6a.chunk.js",
     "runtime-main.js": "/PortfolioWebsite/static/js/runtime-main.906d1dcc.js",
-    "static/js/2.88d51d2a.chunk.js": "/PortfolioWebsite/static/js/2.88d51d2a.chunk.js",
+    "static/js/2.2b6da27d.chunk.js": "/PortfolioWebsite/static/js/2.2b6da27d.chunk.js",
     "index.html": "/PortfolioWebsite/index.html",
-    "static/js/2.88d51d2a.chunk.js.LICENSE.txt": "/PortfolioWebsite/static/js/2.88d51d2a.chunk.js.LICENSE.txt",
+    "static/js/2.2b6da27d.chunk.js.LICENSE.txt": "/PortfolioWebsite/static/js/2.2b6da27d.chunk.js.LICENSE.txt",
     "static/media/Benjamin_Jordan_Resume_2026.7ebd3d86.pdf": "/PortfolioWebsite/static/media/Benjamin_Jordan_Resume_2026.7ebd3d86.pdf",
     "static/media/EQ2.4f946a9f.PNG": "/PortfolioWebsite/static/media/EQ2.4f946a9f.PNG",
     "static/media/EntropyAudioDesign.f88985b7.png": "/PortfolioWebsite/static/media/EntropyAudioDesign.f88985b7.png",
@@ -25,7 +25,6 @@
     "static/media/SAE1.ee662d30.PNG": "/PortfolioWebsite/static/media/SAE1.ee662d30.PNG",
     "static/media/SAE2.2881e408.PNG": "/PortfolioWebsite/static/media/SAE2.2881e408.PNG",
     "static/media/SAE4.5677207e.PNG": "/PortfolioWebsite/static/media/SAE4.5677207e.PNG",
-    "static/media/Screenshot from 2026-02-01 11-47-10.1212c2be.png": "/PortfolioWebsite/static/media/Screenshot from 2026-02-01 11-47-10.1212c2be.png",
     "static/media/SynthLM3.828823aa.PNG": "/PortfolioWebsite/static/media/SynthLM3.828823aa.PNG",
     "static/media/SynthLM4.a3f325ba.PNG": "/PortfolioWebsite/static/media/SynthLM4.a3f325ba.PNG",
     "static/media/acoustic-guitar.af60ebe2.mp3": "/PortfolioWebsite/static/media/acoustic-guitar.af60ebe2.mp3",
@@ -39,10 +38,11 @@
     "static/media/Layout.scss": "/PortfolioWebsite/static/media/dots.9978678b.svg",
     "static/media/dslabs1.d3e62336.PNG": "/PortfolioWebsite/static/media/dslabs1.d3e62336.PNG",
     "static/media/dslabs2.37fb7c6f.png": "/PortfolioWebsite/static/media/dslabs2.37fb7c6f.png",
+    "static/media/entropy-ui.2e8c12a5.png": "/PortfolioWebsite/static/media/entropy-ui.2e8c12a5.png",
     "static/media/eq-dry.d1d955e3.mp3": "/PortfolioWebsite/static/media/eq-dry.d1d955e3.mp3",
     "static/media/eq-wet.9ed82bf8.mp3": "/PortfolioWebsite/static/media/eq-wet.9ed82bf8.mp3",
+    "static/media/flowgrpo.e40e85a0.png": "/PortfolioWebsite/static/media/flowgrpo.e40e85a0.png",
     "static/media/frontend.920c5237.PNG": "/PortfolioWebsite/static/media/frontend.920c5237.PNG",
-    "static/media/img.ba5bf037.png": "/PortfolioWebsite/static/media/img.ba5bf037.png",
     "static/media/layer2_feat2.d8481bae.png": "/PortfolioWebsite/static/media/layer2_feat2.d8481bae.png",
     "static/media/lofi-rhodes.00c10486.mp3": "/PortfolioWebsite/static/media/lofi-rhodes.00c10486.mp3",
     "static/media/newsmaller.c434568e.jpg": "/PortfolioWebsite/static/media/newsmaller.c434568e.jpg",
@@ -52,8 +52,8 @@
   },
   "entrypoints": [
     "static/js/runtime-main.906d1dcc.js",
-    "static/js/2.88d51d2a.chunk.js",
-    "static/css/main.ce3ba01f.chunk.css",
-    "static/js/main.40d9af60.chunk.js"
+    "static/js/2.2b6da27d.chunk.js",
+    "static/css/main.96b15da6.chunk.css",
+    "static/js/main.831b6f6a.chunk.js"
   ]
 }
