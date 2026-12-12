@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/PortfolioWebsite/static/css/main.96b15da6.chunk.css",
-    "main.js": "/PortfolioWebsite/static/js/main.c1ff37f8.chunk.js",
+    "main.js": "/PortfolioWebsite/static/js/main.8881b62b.chunk.js",
     "runtime-main.js": "/PortfolioWebsite/static/js/runtime-main.906d1dcc.js",
     "static/js/2.2b6da27d.chunk.js": "/PortfolioWebsite/static/js/2.2b6da27d.chunk.js",
     "index.html": "/PortfolioWebsite/index.html",
@@ -57,6 +57,6 @@
     "static/js/runtime-main.906d1dcc.js",
     "static/js/2.2b6da27d.chunk.js",
     "static/css/main.96b15da6.chunk.css",
-    "static/js/main.c1ff37f8.chunk.js"
+    "static/js/main.8881b62b.chunk.js"
   ]
 }
