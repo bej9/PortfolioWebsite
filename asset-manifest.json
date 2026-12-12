@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/PortfolioWebsite/static/css/main.96b15da6.chunk.css",
-    "main.js": "/PortfolioWebsite/static/js/main.831b6f6a.chunk.js",
+    "main.js": "/PortfolioWebsite/static/js/main.c1ff37f8.chunk.js",
     "runtime-main.js": "/PortfolioWebsite/static/js/runtime-main.906d1dcc.js",
     "static/js/2.2b6da27d.chunk.js": "/PortfolioWebsite/static/js/2.2b6da27d.chunk.js",
     "index.html": "/PortfolioWebsite/index.html",
@@ -27,13 +27,14 @@
     "static/media/SAE4.5677207e.PNG": "/PortfolioWebsite/static/media/SAE4.5677207e.PNG",
     "static/media/SynthLM3.828823aa.PNG": "/PortfolioWebsite/static/media/SynthLM3.828823aa.PNG",
     "static/media/SynthLM4.a3f325ba.PNG": "/PortfolioWebsite/static/media/SynthLM4.a3f325ba.PNG",
-    "static/media/acoustic-guitar.af60ebe2.mp3": "/PortfolioWebsite/static/media/acoustic-guitar.af60ebe2.mp3",
+    "static/media/acoustic-guitar.401053cb.wav": "/PortfolioWebsite/static/media/acoustic-guitar.401053cb.wav",
+    "static/media/analog-kick.58c9c414.wav": "/PortfolioWebsite/static/media/analog-kick.58c9c414.wav",
     "static/media/audiocraft1.7119c8f1.png": "/PortfolioWebsite/static/media/audiocraft1.7119c8f1.png",
-    "static/media/cinematic-drums.f6161905.mp3": "/PortfolioWebsite/static/media/cinematic-drums.f6161905.mp3",
+    "static/media/cinematic-drums.b8689bc1.wav": "/PortfolioWebsite/static/media/cinematic-drums.b8689bc1.wav",
     "static/media/clarinet-dry.7f32045e.mp3": "/PortfolioWebsite/static/media/clarinet-dry.7f32045e.mp3",
     "static/media/clarinet-wet.0e96b129.mp3": "/PortfolioWebsite/static/media/clarinet-wet.0e96b129.mp3",
     "static/media/clarinet-wet2.77a5b03a.mp3": "/PortfolioWebsite/static/media/clarinet-wet2.77a5b03a.mp3",
-    "static/media/deep-house-groove.5b9de6fd.wav": "/PortfolioWebsite/static/media/deep-house-groove.5b9de6fd.wav",
+    "static/media/deep-house-groove.ae92a177.wav": "/PortfolioWebsite/static/media/deep-house-groove.ae92a177.wav",
     "static/media/dit.748b4c71.png": "/PortfolioWebsite/static/media/dit.748b4c71.png",
     "static/media/Layout.scss": "/PortfolioWebsite/static/media/dots.9978678b.svg",
     "static/media/dslabs1.d3e62336.PNG": "/PortfolioWebsite/static/media/dslabs1.d3e62336.PNG",
@@ -44,16 +45,18 @@
     "static/media/flowgrpo.e40e85a0.png": "/PortfolioWebsite/static/media/flowgrpo.e40e85a0.png",
     "static/media/frontend.920c5237.PNG": "/PortfolioWebsite/static/media/frontend.920c5237.PNG",
     "static/media/layer2_feat2.d8481bae.png": "/PortfolioWebsite/static/media/layer2_feat2.d8481bae.png",
-    "static/media/lofi-rhodes.00c10486.mp3": "/PortfolioWebsite/static/media/lofi-rhodes.00c10486.mp3",
+    "static/media/lofi-rhodes.c615386a.wav": "/PortfolioWebsite/static/media/lofi-rhodes.c615386a.wav",
     "static/media/newsmaller.c434568e.jpg": "/PortfolioWebsite/static/media/newsmaller.c434568e.jpg",
-    "static/media/reese-bass-loop.5f563e5e.mp3": "/PortfolioWebsite/static/media/reese-bass-loop.5f563e5e.mp3",
-    "static/media/tenor-saxophone.5d0b2023.mp3": "/PortfolioWebsite/static/media/tenor-saxophone.5d0b2023.mp3",
-    "static/media/wide-synth-chords.8719b090.mp3": "/PortfolioWebsite/static/media/wide-synth-chords.8719b090.mp3"
+    "static/media/rock-song.b5fbab16.wav": "/PortfolioWebsite/static/media/rock-song.b5fbab16.wav",
+    "static/media/synth-arp.6ed129ae.wav": "/PortfolioWebsite/static/media/synth-arp.6ed129ae.wav",
+    "static/media/tenor-saxophone.7d4a2683.wav": "/PortfolioWebsite/static/media/tenor-saxophone.7d4a2683.wav",
+    "static/media/vocal-harmonies.fc4dd823.wav": "/PortfolioWebsite/static/media/vocal-harmonies.fc4dd823.wav",
+    "static/media/wide-synth-chords.d800cb8f.wav": "/PortfolioWebsite/static/media/wide-synth-chords.d800cb8f.wav"
   },
   "entrypoints": [
     "static/js/runtime-main.906d1dcc.js",
     "static/js/2.2b6da27d.chunk.js",
     "static/css/main.96b15da6.chunk.css",
-    "static/js/main.831b6f6a.chunk.js"
+    "static/js/main.c1ff37f8.chunk.js"
   ]
 }
