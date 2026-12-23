@@ -1,11 +1,11 @@
 {
   "files": {
-    "main.css": "/PortfolioWebsite/static/css/main.96b15da6.chunk.css",
-    "main.js": "/PortfolioWebsite/static/js/main.8881b62b.chunk.js",
+    "main.css": "/PortfolioWebsite/static/css/main.ffa5ad33.chunk.css",
+    "main.js": "/PortfolioWebsite/static/js/main.16ebcc5d.chunk.js",
     "runtime-main.js": "/PortfolioWebsite/static/js/runtime-main.906d1dcc.js",
-    "static/js/2.2b6da27d.chunk.js": "/PortfolioWebsite/static/js/2.2b6da27d.chunk.js",
+    "static/js/2.7fc63917.chunk.js": "/PortfolioWebsite/static/js/2.7fc63917.chunk.js",
     "index.html": "/PortfolioWebsite/index.html",
-    "static/js/2.2b6da27d.chunk.js.LICENSE.txt": "/PortfolioWebsite/static/js/2.2b6da27d.chunk.js.LICENSE.txt",
+    "static/js/2.7fc63917.chunk.js.LICENSE.txt": "/PortfolioWebsite/static/js/2.7fc63917.chunk.js.LICENSE.txt",
     "static/media/Benjamin_Jordan_Resume_2026.7ebd3d86.pdf": "/PortfolioWebsite/static/media/Benjamin_Jordan_Resume_2026.7ebd3d86.pdf",
     "static/media/EQ2.4f946a9f.PNG": "/PortfolioWebsite/static/media/EQ2.4f946a9f.PNG",
     "static/media/EntropyAudioDesign.f88985b7.png": "/PortfolioWebsite/static/media/EntropyAudioDesign.f88985b7.png",
@@ -55,8 +55,8 @@
   },
   "entrypoints": [
     "static/js/runtime-main.906d1dcc.js",
-    "static/js/2.2b6da27d.chunk.js",
-    "static/css/main.96b15da6.chunk.css",
-    "static/js/main.8881b62b.chunk.js"
+    "static/js/2.7fc63917.chunk.js",
+    "static/css/main.ffa5ad33.chunk.css",
+    "static/js/main.16ebcc5d.chunk.js"
   ]
 }
